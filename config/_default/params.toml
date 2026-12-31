@@ -18,8 +18,8 @@ SortBy              = "default"
     lastUpdated = ":date_full"
 
 [sidebar]
-    emoji    = "🍥"
-    subtitle = "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    emoji    = "🚀"
+    subtitle = "Blog chia sẻ kiến thức lập trình và cuộc sống dev"
     avatar   = "img/avatar.png"
 
 [article]

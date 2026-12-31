@@ -1,5 +1,5 @@
 ---
-title: "Search"
+title: "Tìm kiếm"
 slug: "search"
 layout: "search"
 outputs:
